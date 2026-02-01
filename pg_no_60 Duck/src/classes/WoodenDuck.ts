@@ -1,4 +1,4 @@
-import { Duck } from "./duck";
+import { Duck } from "./Duck";
 import { FlyNoWay } from "./FlyNoWay";
 import { Silence } from "./Silence";
 

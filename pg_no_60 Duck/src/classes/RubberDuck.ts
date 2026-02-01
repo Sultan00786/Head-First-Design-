@@ -1,4 +1,4 @@
-import { Duck } from "./duck";
+import { Duck } from "./Duck";
 import { FlyNoWay } from "./FlyNoWay";
 import { Suack } from "./Suack";
 export class RubberDuck extends Duck {
