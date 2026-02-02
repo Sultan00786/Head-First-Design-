@@ -1,1 +1,1 @@
-{"root":["./src/main.ts"],"version":"5.7.3"}
+{"root":["./src/main.ts","./src/classes/currentcondition.ts","./src/classes/heatindes.ts","./src/classes/observerdataobj.ts","./src/classes/weatherforcast.ts","./src/classes/weatherobj.ts","./src/classes/weatherstatus.ts","./src/interfaces/displayelement.ts","./src/interfaces/observer.ts","./src/interfaces/subject.ts"],"version":"5.7.3"}
